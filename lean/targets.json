@@ -9,5 +9,36 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-002740-A8A3-LagrangeBasisIntegralMinimumFirstOrder",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "3a718b9b3c1742c365d3434338fb1ae69bcd97e09f8118748b60bd3faba8d4c5",
+      "source": {
+        "revision": "0f74cf2ac918191f68d70360a4e9a17adb708765",
+        "path": "README.md",
+        "sha256": "c6e51fb0742a16c941b0392ac9551f1b259114a72634533ebb74cc10711ad519",
+        "authors": [
+          "Paul Erdős",
+          "József Szabados",
+          "A. K. Varma",
+          "Péter Vértesi"
+        ],
+        "locator": "Erdős, Szabados, Varma and Vértesi (1994), printed p. 59 (PDF p. 61), the conjecture immediately after “Also, we conjecture that” and before “Remark”, with the nodes and integral from equations (1)–(2) on printed p. 55 (PDF p. 57). Erdős Problems no. 1131, the final question beginning “In particular, is it true that”.",
+        "prior_credit": "Erdős posed the minimization problem and gave a lower bound approaching two in 1961. Erdős, Szabados, Varma and Vértesi proved a quantitative lower bound and recorded the first-order conjecture in 1994. Fejér determined the extremal nodes for the maximum of the squared sum. Szabados determined when those nodes minimize the integral. / Erdős 于 1961 年提出极小化问题并给出趋于二的下界。Erdős、Szabados、Varma 和 Vértesi 于 1994 年证明了定量下界并提出一阶修正猜想。Fejér 确定了使平方和的最大值最小的节点，Szabados 确定了这些节点何时也使积分最小。"
+      },
+      "reading": {
+        "en": {
+          "statement": "For a positive integer $n$, take $n$ distinct real interpolation nodes $x_1,\\ldots,x_n$ in $[-1,1]$. Define the Lagrange basis polynomials and the integral of their squared values by\n\n$$\\ell_k(t)=\\frac{\\prod_{j\\ne k}(t-x_j)}{\\prod_{j\\ne k}(x_k-x_j)},\\qquad\nI_n(x_1,\\ldots,x_n)=\\int_{-1}^{1}\\sum_{k=1}^{n}|\\ell_k(t)|^2\\,dt.$$\n\nBy symmetry we may put the nodes in increasing order. Let\n\n$$m_n=\\inf\\bigl\\{I_n(x_1,\\ldots,x_n):-1\\le x_1<\\cdots<x_n\\le 1\\bigr\\}.$$\n\nIs it true that\n\n$$\\lim_{n\\to\\infty}n(2-m_n)=1.$$\n\nEquivalently, is $m_n=2-\\frac1n+o(1/n)$ as $n\\to\\infty$? For each fixed $n$ the infimum is attained, so $m_n$ also gives the minimum in the original formulation.",
+          "title": "Erdős’s conjecture on the first correction to the minimum integral of squared Lagrange basis functions",
+          "value": "This formulation fixes the coefficient in the first-order correction to the optimum over all distinct real interpolation nodes. It gives a single proposition whose proof or disproof answers the asymptotic question in Erdős Problems 1131."
+        },
+        "zh": {
+          "statement": "设 $n$ 为正整数，在 $[-1,1]$ 中取 $n$ 个两两不同的实插值节点 $x_1,\\ldots,x_n$。定义 Lagrange 插值基多项式及其平方和的积分\n\n$$\\ell_k(t)=\\frac{\\prod_{j\\ne k}(t-x_j)}{\\prod_{j\\ne k}(x_k-x_j)},\\qquad\nI_n(x_1,\\ldots,x_n)=\\int_{-1}^{1}\\sum_{k=1}^{n}|\\ell_k(t)|^2\\,dt.$$\n\n交换节点次序不改变积分值，可以将节点按递增顺序排列。令\n\n$$m_n=\\inf\\bigl\\{I_n(x_1,\\ldots,x_n):-1\\le x_1<\\cdots<x_n\\le 1\\bigr\\}.$$\n\n是否有\n\n$$\\lim_{n\\to\\infty}n(2-m_n)=1.$$\n\n等价地，当 $n\\to\\infty$ 时，是否有 $m_n=2-\\frac1n+o(1/n)$？对于每个固定的 $n$，下确界都能取到，因此 $m_n$ 也等于原文所说的最小值。",
+          "title": "Erdős 关于 Lagrange 插值基函数平方和积分最小值的一阶修正猜想",
+          "value": "这一形式化将所有互异实插值节点上的最优值的一阶修正系数写成明确的极限。证明或否证这个命题即可回答 Erdős Problems 第 1131 题的渐近提问。"
+        }
+      }
+    }
+  }
 }
